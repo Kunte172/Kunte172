@@ -8,7 +8,7 @@
 
 I'm a computer science student in Vietnam building machine learning apps and prototyping robots. On the AI side, I work on NLP and computer vision projects with demos you can try. In robotics, I use Webots, KiCAD for simulation and ESP32 for hardware prototypes.
 
-**Open to internships and entry-level roles in AI engineering and robotics.**
+**Open to internships and entry level roles in AI engineering and robotics.**
 
 ## Selected projects
 
@@ -20,8 +20,8 @@ I'm a computer science student in Vietnam building machine learning apps and pro
 
 ### Robotics: R1 / R2 semiconductor challenge
 
-- **Simulation:** A two-robot Webots prototype for a semiconductor handling task, with distinct roles for moving workpieces and activating stations.
-- **Hardware:** Bench-tested the lift motor in both directions.
+- **Simulation:** Two robots Webots prototype for a semiconductor handling task, with distinct roles for moving workpieces and activating stations.
+- **Hardware:** Bench tested the lift motor in both directions.
 - **Design:** Explored how R2 could remain autonomous while coordinating with R1 after workpiece placement.
 
 ## Toolkit
