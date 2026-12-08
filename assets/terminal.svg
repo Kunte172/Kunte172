@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 305" width="900" height="305" role="img" aria-labelledby="title desc">
+<title id="title">Kunte's AI and Robotics terminal</title>
+<desc id="desc">An animated terminal window with an AI and Robotics heading and a robot diagram.</desc>
+<defs>
+  <linearGradient id="window" x2="1" y2="1">
+    <stop stop-color="#0b1020"/><stop offset="1" stop-color="#151c36"/>
+  </linearGradient>
+  <linearGradient id="line">
+    <stop stop-color="#54f4ca" stop-opacity="0"/><stop offset=".5" stop-color="#54f4ca"/><stop offset="1" stop-color="#54f4ca" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+    <path d="M18 0H0V18" fill="none" stroke="#243855" stroke-opacity=".4"/>
+  </pattern>
+  <clipPath id="panel"><rect x="24" y="62" width="248" height="217" rx="14"/></clipPath>
+  <clipPath id="type"><rect class="type-mask" x="300" y="203" width="445" height="26"/></clipPath>
+</defs>
+<style>
+  .type-mask { animation: typing 6s steps(31,end) both; transform-origin: 300px 203px; }
+  .scan { animation: scanning 3.8s ease-in-out 2; }
+  .cursor { animation: blink 1s step-end 5; }
+  @keyframes typing { 0%, 7% { transform: scaleX(0); } 55%, 100% { transform: scaleX(1); } }
+  @keyframes scanning { 0% { transform: translateY(0px); opacity: 0; } 18%,82% { opacity: .8; } 100% { transform: translateY(150px); opacity: 0; } }
+  @keyframes blink { 50% { opacity: .15; } }
+  @media (prefers-reduced-motion: reduce) { .type-mask,.scan,.cursor { animation: none; } }
+</style>
+<rect x="1" y="1" width="898" height="303" rx="20" fill="url(#window)" stroke="#354368" stroke-width="2"/>
+<path d="M2 46H898" stroke="#273653"/>
+<circle cx="27" cy="24" r="5" fill="#ff747c"/><circle cx="44" cy="24" r="5" fill="#ffca6a"/><circle cx="61" cy="24" r="5" fill="#54f4ca"/>
+<g font-family="monospace">
+  <text x="450" y="28" text-anchor="middle" fill="#abc2e8" font-size="13">kunte@github:~/profile</text>
+  <rect x="742" y="13" width="134" height="23" rx="11.5" fill="#102a35" stroke="#24505d"/>
+  <circle cx="756" cy="24.5" r="3" fill="#54f4ca"/>
+  <text x="766" y="29" fill="#a0ffdf" font-size="11">OPEN TO WORK</text>
+  <rect x="24" y="62" width="248" height="217" rx="14" fill="#0b1222" stroke="#283d59"/>
+  <g clip-path="url(#panel)"><rect x="24" y="62" width="248" height="217" fill="url(#grid)"/>
+    <g stroke="#77adff" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M148 121v-18M97 146H84v38h13m102-38h13v38h-13M109 212h78"/>
+      <rect x="97" y="122" width="102" height="78" rx="16" fill="#132444"/>
+      <path d="M137 179h22"/>
+    </g>
+    <circle cx="148" cy="101" r="4" fill="#54f4ca"/>
+    <circle cx="128" cy="153" r="5" fill="#54f4ca"/><circle cx="168" cy="153" r="5" fill="#54f4ca"/>
+    <rect class="scan" x="25" y="99" width="246" height="2" fill="url(#line)" opacity="0"/>
+  </g>
+  <text x="43" y="88" fill="#54f4ca" font-size="12" font-weight="700">01 // ROBOTICS</text>
+  <text x="43" y="256" fill="#abc2e8" font-size="12">SIMULATION + HARDWARE</text>
+  <text x="300" y="91" fill="#54f4ca" font-size="13" font-weight="700">02 // ABOUT ME</text>
+  <text x="298" y="142" fill="#f2f5ff" font-size="43" font-weight="700" font-family="system-ui, sans-serif">Hi, I'm Kunte</text>
+  <text x="300" y="177" fill="#a6bafa" font-size="23" font-weight="700" font-family="system-ui, sans-serif">AI Engineering &amp; Robotics</text>
+  <rect x="296" y="201" width="580" height="52" rx="9" fill="#0c1427" stroke="#283d59"/>
+  <g clip-path="url(#type)"><text x="309" y="224" fill="#c3e8f5" font-size="16">$ build --ai --robotics</text></g>
+  <rect class="cursor" x="546" y="211" width="8" height="14" rx="1" fill="#54f4ca"/>
+  <text x="309" y="243" fill="#a5bddd" font-size="11">PYTHON / WEBOTS / ESP32</text>
+</g>
+</svg>
